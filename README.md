@@ -8,18 +8,6 @@
 
 </div>
 
-<a id="console"></a>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/console.svg" alt="Terminal window frame showing whoami, verbatim about text, projects listing, and telemetry meters" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/signal.svg" alt="Station signal wave divider" width="100%" />
-</div>
-
 <a id="observatory"></a>
 
 <div align="center">
@@ -31,28 +19,6 @@
 </picture>
 
 <br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/telemetry.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/telemetry.svg">
-  <img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/telemetry-fallback.svg" alt="Telemetry gauge readout showing 5 metrics" width="100%" />
-</picture>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/signal.svg" alt="Station signal wave divider" width="100%" />
-
-</div>
-
-<a id="hangar"></a>
-
-<div align="center">
-
-<a href="https://github.com/tshivaneshk/Spyware-Project"><img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/ship-android-forensics.svg?v=cb003c9" alt="Android Security and Forensics platform vessel" width="48%" /></a>
-&nbsp;
-<a href="https://github.com/tshivaneshk/Wolfsniff"><img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/ship-wolfsniff.svg?v=cb003c9" alt="Wolfsniff network intrusion detection system vessel" width="48%" /></a>
-
-<br/><br/>
 
 <img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/signal.svg" alt="Station signal wave divider" width="100%" />
 
