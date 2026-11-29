@@ -1,59 +1,35 @@
-<div align="center">
+# T Shivanesh Kumar
 
-<img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/dock.svg" alt="Animated orbital station scene where a small ship docks while the name T Shivanesh Kumar draws itself in." width="100%" />
+**Android Security · Malware Analysis · Network Intrusion Detection**
 
-<br/>
+I’m a B.Tech cybersecurity student who builds tools to understand what software does at runtime. My Android work starts with two questions: what can I learn from an APK, and what does the app actually do once it’s running?
 
-<img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/signal.svg" alt="Station signal wave divider" width="100%" />
+[Portfolio](https://tshivaneshk-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tshivaneshk/)
 
-</div>
+<img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/dock.svg" alt="A small ship docks at an orbital station as my name appears." width="100%" />
 
-<a id="observatory"></a>
+## Selected projects
 
-<div align="center">
+### [Android Security & Forensics](https://github.com/tshivaneshk/Spyware-Project)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/output/profile-night-rainbow.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/output/profile-green-animate.svg">
-  <img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/city-fallback.svg" alt="3D isometric contribution city observatory visualization" width="100%" />
-</picture>
+I’m building a desktop tool that brings static APK analysis and runtime inspection into one place. It uses Android Debug Bridge (ADB) to monitor running processes and inspect network connections, so I can compare what an APK contains with what the app does on a device.
 
-<br/>
+### [Wolfsniff](https://github.com/tshivaneshk/Wolfsniff)
 
-<img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/signal.svg" alt="Station signal wave divider" width="100%" />
+Wolfsniff is my network intrusion detection project. It combines packet capture in C with a Random Forest classifier in Python and maps detections to MITRE ATT&CK techniques. My focus is on connecting a model’s prediction to the network activity behind it.
 
-<img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/cargo-orbit.svg?v=cb003c9" alt="Orbital cargo core with three concentric rotating technology rings" width="100%" />
+## What I’m exploring
 
-<br/>
+- **Android internals** — tracing how apps interact with the operating system using ADB and Frida.
+- **Reverse engineering** — following program logic in CTF challenges and writing Python scripts to reproduce a solution.
+- **Network analysis** — inspecting packet captures in Wireshark to understand the traffic behind an alert.
 
 <details>
-  <summary>Full cargo manifest</summary>
-  <br/>
-  <a href="https://skillicons.dev" target="_blank">
-    <img src="https://skillicons.dev/icons?i=python,kotlin,c,cpp,ts,js,html,css,androidstudio,linux,bash,git,github,scikitlearn,wireshark&theme=dark&perline=8" alt="Complete technology stack icons manifest" />
-  </a>
+  <summary>GitHub contributions in 3D</summary>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/output/profile-night-rainbow.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/output/profile-green-animate.svg">
+    <img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/city-fallback.svg" alt="An isometric city showing my GitHub contribution history." width="100%" />
+  </picture>
 </details>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/signal.svg" alt="Station signal wave divider" width="100%" />
-
-</div>
-
-<a id="contact"></a>
-
-<div align="center">
-
-<a href="https://tshivaneshk-portfolio.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/PORTFOLIO-111A2E?style=for-the-badge&logo=vercel&logoColor=00F5D4" alt="Portfolio link" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/tshivaneshk/" target="_blank">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn link" />
-</a>
-&nbsp;
-<a href="https://github.com/tshivaneshk" target="_blank">
-  <img src="https://img.shields.io/badge/GITHUB-17233D?style=for-the-badge&logo=github&logoColor=E6EDF7" alt="GitHub link" />
-</a>
-
-</div>
