@@ -1,35 +1,28 @@
-# T Shivanesh Kumar
+<img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/dock.svg" alt="T Shivanesh Kumar — animated orbital docking scene" width="100%" />
 
-**Android Security · Malware Analysis · Network Intrusion Detection**
+Hey 👋 I’m a B.Tech student studying cybersecurity. I like building apps, figuring out how things work, and getting a few friends together to solve a CTF challenge.
 
-I’m a B.Tech cybersecurity student who builds tools to understand what software does at runtime. My Android work starts with two questions: what can I learn from an APK, and what does the app actually do once it’s running?
+## Projects
 
-[Portfolio](https://tshivaneshk-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tshivaneshk/)
-
-<img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/dock.svg" alt="A small ship docks at an orbital station as my name appears." width="100%" />
-
-## Selected projects
-
-### [Android Security & Forensics](https://github.com/tshivaneshk/Spyware-Project)
-
-I’m building a desktop tool that brings static APK analysis and runtime inspection into one place. It uses Android Debug Bridge (ADB) to monitor running processes and inspect network connections, so I can compare what an APK contains with what the app does on a device.
-
-### [Wolfsniff](https://github.com/tshivaneshk/Wolfsniff)
-
-Wolfsniff is my network intrusion detection project. It combines packet capture in C with a Random Forest classifier in Python and maps detections to MITRE ATT&CK techniques. My focus is on connecting a model’s prediction to the network activity behind it.
+- **[Wolfsniff](https://github.com/tshivaneshk/Wolfsniff)** — I built Wolfsniff to spot suspicious network traffic. It captures packets in C and uses a machine learning model in Python to flag what looks unusual.
+- **[Moglog](https://github.com/tshivaneshk/moglog-flutter)** — My mobile app project built with Flutter.
 
 ## What I’m exploring
 
-- **Android internals** — tracing how apps interact with the operating system using ADB and Frida.
-- **Reverse engineering** — following program logic in CTF challenges and writing Python scripts to reproduce a solution.
-- **Network analysis** — inspecting packet captures in Wireshark to understand the traffic behind an alert.
+- How Android apps work under the hood
+- Building mobile apps with Flutter
+- Reverse engineering through CTF challenges
+
+If you’re building something in security or mobile dev, I’d love to hear about it.
+
+[Portfolio](https://tshivaneshk-portfolio.vercel.app/) · [Say hi on LinkedIn](https://www.linkedin.com/in/tshivaneshk/)
 
 <details>
-  <summary>GitHub contributions in 3D</summary>
+  <summary>My GitHub contributions in 3D</summary>
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/output/profile-night-rainbow.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/output/profile-green-animate.svg">
-    <img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/city-fallback.svg" alt="An isometric city showing my GitHub contribution history." width="100%" />
+    <img src="https://raw.githubusercontent.com/tshivaneshk/tshivaneshk/main/assets/city-fallback.svg" alt="My GitHub contributions as a 3D city" width="100%" />
   </picture>
 </details>
